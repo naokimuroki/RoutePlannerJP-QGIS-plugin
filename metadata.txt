@@ -1,0 +1,23 @@
+[general]
+name=RoutePlannerJP
+qgisMinimumVersion=3.28
+qgisMaximumVersion=3.44
+description=国土数値情報の道路データを用いたネットワーク解析プラグイン
+about=国土数値情報・道路データ（2024年度版）のうち、一般道（原典から高速道路や歩道等が除外）を用いて、距離最短・時間最小のルートを上位１～３位まで計算し、ラインデータとして出力するプラグインです。
+ 災害対応や土木工事等での利用を念頭に置き、通行不能箇所をポリゴンで指定して検索したり、幅員の狭い道を除外して検索したりすることができます。
+ 初回起動時にForestgeo.infoのWEBサーバから、約3GBのネットワークデータのダウンロード（ローカルキャッシュ）が行われます。そのため、ユーザ側でプラグイン実行に必要なネットワークデータを作成する必要はありません。
+ データ範囲は全国一円です。ネットワークデータの仕様は、プラグインに同梱されているdata_spec.mdを参照してください。
+version=0.6.0
+author=Forestgeo.info, Naoki Muroki
+email=naoki.muroki.84@forestgeo.info
+homepage=https://forestgeo.info/
+tracker=https://forestgeo.info/
+repository=https://github.com/naokimuroki
+category=Vector
+icon=resources/plugin_icon.png
+tags=routing,forestry,network,shortest path
+experimental=False
+deprecated=False
+hasProcessingProvider=no
+server=False
+supportsQt6=True

@@ -1,0 +1,33 @@
+# RoutePlannerJP データ配信元設定
+# このファイルはユーザーが編集可能。
+# プラグイン起動時に読み込まれ、配信元 URL とキャッシュ先を決定する。
+
+# 配信元 Web サーバの URL
+base_url: https://forestgeo.info/RoutePlannerJP
+
+# 各ファイルの相対パス (base_url からの相対)。
+# 値は base_url と join され、HTTP GET でダウンロードされる。
+data_files:
+  edges: edges_with_travel_time.parquet
+  nodes: nodes.parquet
+  speeds: road_speeds.yaml
+  pref_master: abr/mt_pref_all.csv
+  pref_pos: abr/mt_pref_pos_all.csv
+  city_master: abr/mt_city_all.csv
+  city_pos: abr/mt_city_pos_all.csv
+  town_master: abr/mt_town_all.csv
+
+# 都道府県別 town_pos ファイル (オンデマンドロード時のテンプレート)
+# {:02d} に都道府県番号 (01〜47) が入る。
+town_pos_template: abr/mt_town_pos_pref{:02d}.csv
+
+# ローカルキャッシュ
+# Windows: %USERPROFILE%\.routeplannerjp\data
+# macOS/Linux: $HOME/.routeplannerjp/data
+cache_dir: ~/.routeplannerjp/data
+
+# ダウンロード設定
+download:
+  timeout_seconds: 120
+  chunk_size_bytes: 1048576  # 1 MiB
+  user_agent: RoutePlannerJP/0.6.0 (+https://forestgeo.info/RoutePlannerJP)

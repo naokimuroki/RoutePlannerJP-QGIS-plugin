@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1976" viewBox="0 0 900 1976" font-family="Noto Sans CJK JP">
+<rect width="900" height="1976" fill="#f5f8f6"/>
+<rect x="0" y="0" width="900" height="152" fill="#2e5d44"/>
+<text x="450.0" y="62" font-family="Noto Sans CJK JP" font-size="32" fill="#ffffff" text-anchor="middle" font-weight="bold">道路ネットワークデータができるまで</text>
+<text x="450.0" y="100" font-family="Noto Sans CJK JP" font-size="17" fill="#cfe6d8" text-anchor="middle">全国の地図データ（N13）を、ルート計算に使える形へ変換する 7 ステップ</text>
+<text x="450.0" y="134" font-family="Noto Sans CJK JP" font-size="13.5" fill="#9fc6b0" text-anchor="middle">製品仕様書 3.1 全体フロー</text>
+<rect x="54" y="192" width="800" height="152" rx="20" fill="#000000" opacity="0.06"/>
+<rect x="50" y="186" width="800" height="152" rx="20" fill="#eef0f2" stroke="#6b7280" stroke-width="2"/>
+<rect x="50" y="200" width="7" height="124" rx="3.5" fill="#6b7280"/>
+<circle cx="130" cy="262.0" r="42" fill="#eef0f2" stroke="#6b7280" stroke-width="1.5"/>
+<g transform="translate(118.0,266.0) rotate(-10)"><rect x="-15" y="-19" width="30" height="38" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="2" opacity="0.55"/><line x1="-9" y1="-10" x2="9" y2="-10" stroke="#6b7280" stroke-width="1.6" opacity="0.55"/><line x1="-9" y1="-2" x2="9" y2="-2" stroke="#6b7280" stroke-width="1.6" opacity="0.55"/><line x1="-9" y1="6" x2="4" y2="6" stroke="#6b7280" stroke-width="1.6" opacity="0.55"/></g><g transform="translate(130.0,260.0) rotate(4)"><rect x="-15" y="-19" width="30" height="38" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="2" opacity="0.75"/><line x1="-9" y1="-10" x2="9" y2="-10" stroke="#6b7280" stroke-width="1.6" opacity="0.75"/><line x1="-9" y1="-2" x2="9" y2="-2" stroke="#6b7280" stroke-width="1.6" opacity="0.75"/><line x1="-9" y1="6" x2="4" y2="6" stroke="#6b7280" stroke-width="1.6" opacity="0.75"/></g><g transform="translate(142.0,268.0) rotate(12)"><rect x="-15" y="-19" width="30" height="38" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="2" opacity="0.95"/><line x1="-9" y1="-10" x2="9" y2="-10" stroke="#6b7280" stroke-width="1.6" opacity="0.95"/><line x1="-9" y1="-2" x2="9" y2="-2" stroke="#6b7280" stroke-width="1.6" opacity="0.95"/><line x1="-9" y1="6" x2="4" y2="6" stroke="#6b7280" stroke-width="1.6" opacity="0.95"/></g>
+<circle cx="99" cy="231.0" r="16" fill="#6b7280"/>
+<text x="99" y="236.5" font-family="Noto Sans CJK JP" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">原</text>
+<text x="210" y="230" font-family="Noto Sans CJK JP" font-size="22" fill="#6b7280" font-weight="bold">原典データ（国土数値情報 N13）</text>
+<text x="210" y="259" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">全国の道路網。都道府県ごとに</text>
+<text x="210" y="282" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">バラバラの地図ファイル。</text>
+<rect x="210" y="303" width="84" height="22" rx="11" fill="#eef0f2" stroke="#6b7280" stroke-width="1"/>
+<text x="219" y="318" font-family="Noto Sans CJK JP" font-size="13" fill="#6b7280" font-weight="bold">N13-*.shp</text>
+<line x1="130" y1="344" x2="130" y2="372" stroke="#9aa5a0" stroke-width="3"/>
+<path d="M122,370 L130,380 L138,370 Z" fill="#9aa5a0"/>
+<rect x="54" y="388" width="800" height="152" rx="20" fill="#000000" opacity="0.06"/>
+<rect x="50" y="382" width="800" height="152" rx="20" fill="#ffffff" stroke="#e2e8e3" stroke-width="1.4"/>
+<rect x="50" y="396" width="7" height="124" rx="3.5" fill="#d97b46"/>
+<circle cx="130" cy="458.0" r="42" fill="#fbeee4" stroke="#d97b46" stroke-width="1.5"/>
+<circle cx="117.0" cy="438.0" r="2.4" fill="#d97b46"/><circle cx="130.0" cy="436.0" r="2.4" fill="#d97b46"/><circle cx="143.0" cy="438.0" r="2.4" fill="#d97b46"/><path d="M108,446.0 L152,446.0 L136,466.0 L136,476.0 L124,480.0 L124,466.0 Z" fill="none" stroke="#d97b46" stroke-width="2.6" stroke-linejoin="round"/><circle cx="130.0" cy="484.0" r="2.6" fill="#d97b46"/>
+<circle cx="99" cy="427.0" r="16" fill="#d97b46"/>
+<text x="99" y="432.5" font-family="Noto Sans CJK JP" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<text x="210" y="426" font-family="Noto Sans CJK JP" font-size="22" fill="#1f2937" font-weight="bold">まとめて、ふるいにかける</text>
+<text x="210" y="455" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">バラバラのデータを1つに結合。車が通れない道を</text>
+<text x="210" y="478" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">除外し、道の種類などの目印を付ける。</text>
+<rect x="210" y="499" width="120" height="22" rx="11" fill="#fbeee4" stroke="#d97b46" stroke-width="1"/>
+<text x="219" y="514" font-family="Noto Sans CJK JP" font-size="13" fill="#d97b46" font-weight="bold">merged.parquet</text>
+<line x1="130" y1="540" x2="130" y2="568" stroke="#9aa5a0" stroke-width="3"/>
+<path d="M122,566 L130,576 L138,566 Z" fill="#9aa5a0"/>
+<rect x="54" y="584" width="800" height="152" rx="20" fill="#000000" opacity="0.06"/>
+<rect x="50" y="578" width="800" height="152" rx="20" fill="#ffffff" stroke="#e2e8e3" stroke-width="1.4"/>
+<rect x="50" y="592" width="7" height="124" rx="3.5" fill="#c6a12a"/>
+<circle cx="130" cy="654.0" r="42" fill="#f8f2db" stroke="#c6a12a" stroke-width="1.5"/>
+<line x1="104.0" y1="646.0" x2="122.0" y2="646.0" stroke="#c6a12a" stroke-width="2.6" stroke-linecap="round"/><line x1="138.0" y1="662.0" x2="156.0" y2="662.0" stroke="#c6a12a" stroke-width="2.6" stroke-linecap="round"/><circle cx="122.0" cy="646.0" r="3.4" fill="#c6a12a"/><circle cx="138.0" cy="662.0" r="3.4" fill="#c6a12a"/><path d="M127,652.0 L130,654.0 L127,656.0" fill="none" stroke="#c6a12a" stroke-width="2"/><line x1="118.0" y1="653.0" x2="129.0" y2="653.0" stroke="#c6a12a" stroke-width="1.8" stroke-linecap="round"/><line x1="131.0" y1="655.0" x2="142.0" y2="655.0" stroke="#c6a12a" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="99" cy="623.0" r="16" fill="#c6a12a"/>
+<text x="99" y="628.5" font-family="Noto Sans CJK JP" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<text x="210" y="622" font-family="Noto Sans CJK JP" font-size="22" fill="#1f2937" font-weight="bold">ずれた道の端をそろえる</text>
+<text x="210" y="651" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">地図の升目（メッシュ）の継ぎ目でずれた端どうしを揃える。</text>
+<text x="210" y="674" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">立体交差を誤って繋がないよう高さ別に処理。</text>
+<rect x="210" y="695" width="127" height="22" rx="11" fill="#f8f2db" stroke="#c6a12a" stroke-width="1"/>
+<text x="219" y="710" font-family="Noto Sans CJK JP" font-size="13" fill="#c6a12a" font-weight="bold">snapped.parquet</text>
+<line x1="130" y1="736" x2="130" y2="764" stroke="#9aa5a0" stroke-width="3"/>
+<path d="M122,762 L130,772 L138,762 Z" fill="#9aa5a0"/>
+<rect x="54" y="780" width="800" height="152" rx="20" fill="#000000" opacity="0.06"/>
+<rect x="50" y="774" width="800" height="152" rx="20" fill="#ffffff" stroke="#e2e8e3" stroke-width="1.4"/>
+<rect x="50" y="788" width="7" height="124" rx="3.5" fill="#7ba63a"/>
+<circle cx="130" cy="850.0" r="42" fill="#eef5e2" stroke="#7ba63a" stroke-width="1.5"/>
+<line x1="106.0" y1="834.0" x2="154.0" y2="866.0" stroke="#7ba63a" stroke-width="2.4" stroke-linecap="round"/><line x1="106.0" y1="866.0" x2="154.0" y2="834.0" stroke="#7ba63a" stroke-width="2.4" stroke-linecap="round"/><circle cx="130.0" cy="850.0" r="5.0" fill="#ffffff" stroke="#7ba63a" stroke-width="2.6"/><circle cx="107.9" cy="835.3" r="2.6" fill="#7ba63a"/><circle cx="152.1" cy="864.7" r="2.6" fill="#7ba63a"/><circle cx="107.9" cy="864.7" r="2.6" fill="#7ba63a"/><circle cx="152.1" cy="835.3" r="2.6" fill="#7ba63a"/>
+<circle cx="99" cy="819.0" r="16" fill="#7ba63a"/>
+<text x="99" y="824.5" font-family="Noto Sans CJK JP" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<text x="210" y="818" font-family="Noto Sans CJK JP" font-size="22" fill="#1f2937" font-weight="bold">交差点で道を区切る</text>
+<text x="210" y="847" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">道が交わる所で線を分割し、</text>
+<text x="210" y="870" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">交差点ごとの区間に分ける。</text>
+<rect x="210" y="891" width="120" height="22" rx="11" fill="#eef5e2" stroke="#7ba63a" stroke-width="1"/>
+<text x="219" y="906" font-family="Noto Sans CJK JP" font-size="13" fill="#7ba63a" font-weight="bold">broken.parquet</text>
+<line x1="130" y1="932" x2="130" y2="960" stroke="#9aa5a0" stroke-width="3"/>
+<path d="M122,958 L130,968 L138,958 Z" fill="#9aa5a0"/>
+<rect x="54" y="976" width="800" height="152" rx="20" fill="#000000" opacity="0.06"/>
+<rect x="50" y="970" width="800" height="152" rx="20" fill="#ffffff" stroke="#e2e8e3" stroke-width="1.4"/>
+<rect x="50" y="984" width="7" height="124" rx="3.5" fill="#3f9b6e"/>
+<circle cx="130" cy="1046.0" r="42" fill="#e4f3eb" stroke="#3f9b6e" stroke-width="1.5"/>
+<line x1="130.0" y1="1026.0" x2="108.0" y2="1050.0" stroke="#3f9b6e" stroke-width="1.8" stroke-linecap="round"/><line x1="130.0" y1="1026.0" x2="152.0" y2="1050.0" stroke="#3f9b6e" stroke-width="1.8" stroke-linecap="round"/><line x1="108.0" y1="1050.0" x2="130.0" y2="1068.0" stroke="#3f9b6e" stroke-width="1.8" stroke-linecap="round"/><line x1="152.0" y1="1050.0" x2="130.0" y2="1068.0" stroke="#3f9b6e" stroke-width="1.8" stroke-linecap="round"/><line x1="108.0" y1="1050.0" x2="152.0" y2="1050.0" stroke="#3f9b6e" stroke-width="1.8" stroke-linecap="round"/><circle cx="130.0" cy="1026.0" r="4.6" fill="#ffffff" stroke="#3f9b6e" stroke-width="2.4"/><circle cx="108.0" cy="1050.0" r="4.6" fill="#ffffff" stroke="#3f9b6e" stroke-width="2.4"/><circle cx="152.0" cy="1050.0" r="4.6" fill="#ffffff" stroke="#3f9b6e" stroke-width="2.4"/><circle cx="130.0" cy="1068.0" r="4.6" fill="#ffffff" stroke="#3f9b6e" stroke-width="2.4"/>
+<circle cx="99" cy="1015.0" r="16" fill="#3f9b6e"/>
+<text x="99" y="1020.5" font-family="Noto Sans CJK JP" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+<text x="210" y="1014" font-family="Noto Sans CJK JP" font-size="22" fill="#1f2937" font-weight="bold">つながりを地図として整理</text>
+<text x="210" y="1043" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">交差点に番号を振り、道のつながり方を整理。</text>
+<text x="210" y="1066" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">孤立した道のかたまりも把握する。</text>
+<rect x="210" y="1087" width="235" height="22" rx="11" fill="#e4f3eb" stroke="#3f9b6e" stroke-width="1"/>
+<text x="219" y="1102" font-family="Noto Sans CJK JP" font-size="13" fill="#3f9b6e" font-weight="bold">nodes.parquet ＋ edges.parquet</text>
+<line x1="130" y1="1128" x2="130" y2="1156" stroke="#9aa5a0" stroke-width="3"/>
+<path d="M122,1154 L130,1164 L138,1154 Z" fill="#9aa5a0"/>
+<rect x="54" y="1172" width="800" height="152" rx="20" fill="#000000" opacity="0.06"/>
+<rect x="50" y="1166" width="800" height="152" rx="20" fill="#ffffff" stroke="#e2e8e3" stroke-width="1.4"/>
+<rect x="50" y="1180" width="7" height="124" rx="3.5" fill="#2f8f8f"/>
+<circle cx="130" cy="1242.0" r="42" fill="#e1f0f0" stroke="#2f8f8f" stroke-width="1.5"/>
+<line x1="106.0" y1="1250.0" x2="154.0" y2="1250.0" stroke="#2f8f8f" stroke-width="2.6" stroke-linecap="round"/><path d="M108,1244.0 Q130,1216.0 152,1244.0" fill="none" stroke="#2f8f8f" stroke-width="2.6"/><line x1="130.0" y1="1230.0" x2="130.0" y2="1250.0" stroke="#e05c5c" stroke-width="2.2" stroke-linecap="round"/><circle cx="130.0" cy="1250.0" r="3.2" fill="#e05c5c"/>
+<circle cx="99" cy="1211.0" r="16" fill="#2f8f8f"/>
+<text x="99" y="1216.5" font-family="Noto Sans CJK JP" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">5</text>
+<text x="210" y="1210" font-family="Noto Sans CJK JP" font-size="22" fill="#1f2937" font-weight="bold">立体交差を正しく結ぶ</text>
+<text x="210" y="1239" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">高さ別に分けたために切れていた接続を、</text>
+<text x="210" y="1262" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">本来つながるべき所へ結び直す。</text>
+<rect x="210" y="1283" width="235" height="22" rx="11" fill="#e1f0f0" stroke="#2f8f8f" stroke-width="1"/>
+<text x="219" y="1298" font-family="Noto Sans CJK JP" font-size="13" fill="#2f8f8f" font-weight="bold">nodes.parquet ＋ edges.parquet</text>
+<line x1="130" y1="1324" x2="130" y2="1352" stroke="#9aa5a0" stroke-width="3"/>
+<path d="M122,1350 L130,1360 L138,1350 Z" fill="#9aa5a0"/>
+<rect x="54" y="1368" width="800" height="152" rx="20" fill="#000000" opacity="0.06"/>
+<rect x="50" y="1362" width="800" height="152" rx="20" fill="#ffffff" stroke="#e2e8e3" stroke-width="1.4"/>
+<rect x="50" y="1376" width="7" height="124" rx="3.5" fill="#3a78b5"/>
+<circle cx="130" cy="1438.0" r="42" fill="#e4eef7" stroke="#3a78b5" stroke-width="1.5"/>
+<rect x="106" y="1434.0" width="48" height="14" rx="2.5" fill="none" stroke="#3a78b5" stroke-width="2.4"/><line x1="114.0" y1="1434.0" x2="114.0" y2="1439.0" stroke="#3a78b5" stroke-width="1.6" stroke-linecap="round"/><line x1="122.0" y1="1434.0" x2="122.0" y2="1439.0" stroke="#3a78b5" stroke-width="1.6" stroke-linecap="round"/><line x1="130.0" y1="1434.0" x2="130.0" y2="1439.0" stroke="#3a78b5" stroke-width="1.6" stroke-linecap="round"/><line x1="138.0" y1="1434.0" x2="138.0" y2="1439.0" stroke="#3a78b5" stroke-width="1.6" stroke-linecap="round"/><line x1="146.0" y1="1434.0" x2="146.0" y2="1439.0" stroke="#3a78b5" stroke-width="1.6" stroke-linecap="round"/><text x="130" y="1464.0" font-family="Noto Sans CJK JP" font-size="13" fill="#3a78b5" text-anchor="middle" font-weight="bold">m</text>
+<circle cx="99" cy="1407.0" r="16" fill="#3a78b5"/>
+<text x="99" y="1412.5" font-family="Noto Sans CJK JP" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">6</text>
+<text x="210" y="1406" font-family="Noto Sans CJK JP" font-size="22" fill="#1f2937" font-weight="bold">道の長さを測る</text>
+<text x="210" y="1435" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">地球の丸みを考慮し、各区間が実際に</text>
+<text x="210" y="1458" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">何メートルあるかを正確に計算。</text>
+<rect x="210" y="1479" width="215" height="22" rx="11" fill="#e4eef7" stroke="#3a78b5" stroke-width="1"/>
+<text x="219" y="1494" font-family="Noto Sans CJK JP" font-size="13" fill="#3a78b5" font-weight="bold">edges_with_length_m.parquet</text>
+<line x1="130" y1="1520" x2="130" y2="1548" stroke="#9aa5a0" stroke-width="3"/>
+<path d="M122,1546 L130,1556 L138,1546 Z" fill="#9aa5a0"/>
+<rect x="54" y="1564" width="800" height="152" rx="20" fill="#000000" opacity="0.06"/>
+<rect x="50" y="1558" width="800" height="152" rx="20" fill="#ffffff" stroke="#e2e8e3" stroke-width="1.4"/>
+<rect x="50" y="1572" width="7" height="124" rx="3.5" fill="#4a5fb0"/>
+<circle cx="130" cy="1634.0" r="42" fill="#e7eaf6" stroke="#4a5fb0" stroke-width="1.5"/>
+<rect x="106" y="1630.0" width="22" height="15" rx="2" fill="none" stroke="#4a5fb0" stroke-width="2.2"/><path d="M128,1635.0 L138,1635.0 L144,1639.0 L144,1645.0 L128,1645.0 Z" fill="none" stroke="#4a5fb0" stroke-width="2.2" stroke-linejoin="round"/><circle cx="114.0" cy="1647.0" r="3.2" fill="#ffffff" stroke="#4a5fb0" stroke-width="2"/><circle cx="138.0" cy="1647.0" r="3.2" fill="#ffffff" stroke="#4a5fb0" stroke-width="2"/><circle cx="143.0" cy="1619.0" r="8.5" fill="#ffffff" stroke="#4a5fb0" stroke-width="2.2"/><line x1="143.0" y1="1619.0" x2="143.0" y2="1614.0" stroke="#4a5fb0" stroke-width="1.8" stroke-linecap="round"/><line x1="143.0" y1="1619.0" x2="147.0" y2="1619.0" stroke="#4a5fb0" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="99" cy="1603.0" r="16" fill="#4a5fb0"/>
+<text x="99" y="1608.5" font-family="Noto Sans CJK JP" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">7</text>
+<text x="210" y="1602" font-family="Noto Sans CJK JP" font-size="22" fill="#1f2937" font-weight="bold">速度と所要時間を割り出す</text>
+<text x="210" y="1631" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">道の種類（国道・林道など）と幅から、</text>
+<text x="210" y="1654" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">走行速度と所要時間を計算。</text>
+<rect x="210" y="1675" width="236" height="22" rx="11" fill="#e7eaf6" stroke="#4a5fb0" stroke-width="1"/>
+<text x="219" y="1690" font-family="Noto Sans CJK JP" font-size="13" fill="#4a5fb0" font-weight="bold">edges_with_travel_time.parquet</text>
+<line x1="130" y1="1716" x2="130" y2="1744" stroke="#9aa5a0" stroke-width="3"/>
+<path d="M122,1742 L130,1752 L138,1742 Z" fill="#9aa5a0"/>
+<rect x="54" y="1760" width="800" height="152" rx="20" fill="#000000" opacity="0.06"/>
+<rect x="50" y="1754" width="800" height="152" rx="20" fill="#e3f1e7" stroke="#2e7d4f" stroke-width="2"/>
+<rect x="50" y="1768" width="7" height="124" rx="3.5" fill="#2e7d4f"/>
+<circle cx="130" cy="1830.0" r="42" fill="#e3f1e7" stroke="#2e7d4f" stroke-width="1.5"/>
+<path d="M112,1808.0 L140,1808.0 L150,1818.0 L150,1852.0 L112,1852.0 Z" fill="#ffffff" stroke="#2e7d4f" stroke-width="2.4" stroke-linejoin="round"/><path d="M140,1808.0 L140,1818.0 L150,1818.0" fill="none" stroke="#2e7d4f" stroke-width="2"/><path d="M120,1834.0 L128,1842.0 L143,1824.0" fill="none" stroke="#2e7d4f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="99" cy="1799.0" r="16" fill="#2e7d4f"/>
+<text x="99" y="1804.5" font-family="Noto Sans CJK JP" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">完</text>
+<text x="210" y="1798" font-family="Noto Sans CJK JP" font-size="22" fill="#2e7d4f" font-weight="bold">完成：ルート計算用データ</text>
+<text x="210" y="1827" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">このデータをプラグインが読み込み、</text>
+<text x="210" y="1850" font-family="Noto Sans CJK JP" font-size="15.5" fill="#4b5563">距離・時間の最短ルートを計算します。</text>
+<rect x="210" y="1871" width="392" height="22" rx="11" fill="#e3f1e7" stroke="#2e7d4f" stroke-width="1"/>
+<text x="219" y="1886" font-family="Noto Sans CJK JP" font-size="13" fill="#2e7d4f" font-weight="bold">edges_with_travel_time.parquet（プラグインの主データ）</text>
+<text x="450.0" y="1954" font-family="Noto Sans CJK JP" font-size="12.5" fill="#8a978f" text-anchor="middle">RoutePlannerJP — 国土数値情報 全国道路網データ (N13) より生成</text>
+</svg>
